@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Welcome to My Task Application</h1>
+    <!-- Form that collects user data and shows it in the browser -->
+    <form id="taskForm">
+        <h1>Add your Task Here</h1>
+        <label for="taskName">Enter your Task Name</label>
+        <input type="text" id="taskName" placeholder="Enter your task name"> <br><br>
+        <label for="taskDescription">Enter your Task Description</label>
+        <input id="taskDescription" type="text" placeholder="Enter your task description"> <br><br>
+        <label for="dueDate">When is your task due?</label>
+        <input id="dueDate" type="date" placeholder="When is your task due?"> <br><br>
+        <button type="submit">Add Task</button>
+
+    </form>
+    <h1>My Tasks</h1>
+    <ul id="taskContainer">
+
+    </ul>
+     <script src="index.js"></script>
+</body>
+</html>
